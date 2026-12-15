@@ -1,0 +1,8 @@
+{
+  "name": "voult-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "End-to-end check of the Voult website against the API",
+  "scripts": { "test": "node e2e.js" },
+  "devDependencies": { "jsdom": "^24.0.0" }
+}
